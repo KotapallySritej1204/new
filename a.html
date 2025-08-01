@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Home Page</title>
+    <style>
+        body {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+            background: #f0f4f8;
+            font-family: Arial, sans-serif;
+        }
+        h1 {
+            margin-bottom: 40px;
+        }
+        .button-group {
+            display: flex;
+            gap: 20px;
+        }
+        button {
+            padding: 15px 40px;
+            font-size: 1.2rem;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            background: #0078d7;
+            color: #fff;
+            transition: background 0.2s;
+        }
+        button:hover {
+            background: #005fa3;
+        }
+        #entryBtn {
+            background: #28a745;
+        }
+        #entryBtn:hover {
+            background: #218838;
+        }
+        #exitBtn {
+            background: #dc3545;
+        }
+        #exitBtn:hover {
+            background: #b52a37;
+        }
+    </style>
+</head>
+<body>
+    <h1>Welcome to the Home Page</h1>
+    <div class="button-group">
+        <button id="entryBtn">Entry</button>
+        <button id="exitBtn">Exit</button>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
